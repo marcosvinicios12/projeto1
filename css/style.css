@@ -1,0 +1,57 @@
+header{
+    text-align: center;
+}
+img{
+ width: 120px;
+ height: 140px;
+ border-style: solid ;
+ border-color: gray;
+ box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.6);
+ margin: 5px;
+}
+img:hover{
+    scale: 1.1;
+}
+main{
+    text-align: center;
+    margin-top: 120px;
+}
+header{
+    color: white;
+    background-color: rgb(21, 24, 212);
+}
+.aticle1{
+   color: white;
+    background-color: rgb(21, 24, 212);
+}
+.article2{
+    background-color: white;
+}
+.hr{
+    background-color: white;
+color: white;}
+.footer{
+    text-align: center;
+    background-color: rgb(5, 5, 138);
+    color: white;
+}
+body{
+    margin: 0px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif
+} 
+picture{
+    width: 100px;
+                height: 250px; padding-left: 300px; padding-right: 300px;
+} 
+.cor1{
+    color: black;
+    text-decoration: underline;
+}
+.cor2{
+    text-decoration: none
+
+}
+.border{
+    border: solid 5px 
+}
